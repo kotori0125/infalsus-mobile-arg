@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+:root { color-scheme: dark; font-family: Georgia, 'Times New Roman', 'Noto Serif SC', serif; color: #c9c9c5; background: #101214; }
+html, body, #app { margin: 0; min-height: 100%; }
+body { min-width: 280px; }
+.page { position: relative; min-height: 100svh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 32px 24px; text-align: center; }
+h1 { margin: 0; font-size: clamp(26px, 5vw, 40px); font-weight: 400; line-height: 1.35; letter-spacing: .035em; }
+p { margin: 18px 0 0; color: #858784; font-size: 14px; line-height: 1.8; }
+a { color: #a9aba7; text-decoration: none; border-bottom: 1px solid #4c504d; padding-bottom: 3px; }
+a:hover { color: #e0e1dc; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 1px solid #a9aba7; outline-offset: 6px; }
+.response-link { margin-top: 24px; font-size: 14px; }
+.countdown { margin-top: 22px; font-family: 'Courier New', monospace; font-size: 18px; font-variant-numeric: tabular-nums; color: #858784; }
+form { display: grid; gap: 18px; margin-top: 30px; width: min(100%, 300px); }
+input { width: 100%; border: 0; border-bottom: 1px solid #393d3b; border-radius: 0; background: transparent; color: #c9c9c5; padding: 8px 2px; font: 14px Georgia, serif; }
+button { justify-self: center; border: 0; background: transparent; color: #a9aba7; padding: 8px; font: 14px Georgia, serif; cursor: pointer; }
+button:disabled { opacity: .4; cursor: default; }
